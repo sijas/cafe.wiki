@@ -1,1 +1,0 @@
-![](http://sijas.in/apps/cafe/Mobile/cart.png)![](http://sijas.in/apps/cafe/Mobile/cuisinescreen.png)
